@@ -6,6 +6,7 @@
 
 | 项目 | 平台 | 简介 |
 | --- | --- | --- |
+| [OnlineNovelReader · 小说嗅探阅读器](https://github.com/CandyTek/OnlineNovelReader) | Android | 自动识别小说网页并提取正文，过滤广告，支持书架管理和整本离线缓存。 |
 | [GitHubTurbo · Github加速器](https://github.com/CandyTek/GitHubTurbo) | Windows | 改善 GitHub 网页、Raw、静态资源、Release、Git克隆。 |
 | [CandyLauncher · 快捷启动器](https://github.com/CandyTek/CandyLauncher) | Windows | 轻量级快捷启动器，支持模糊搜索、拼音匹配和插件扩展。 |
 | [FileSendApkExport · 文件传输工具](https://github.com/CandyTek/FileSendApkExport) | Windows | 与 Android 端 Apk kit / APK 导出工具配合，在局域网内互传文件，支持多文件传输和拖放。 |
