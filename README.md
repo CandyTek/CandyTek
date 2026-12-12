@@ -17,6 +17,7 @@
 | [ScreenTTS · 屏幕朗读工具](https://github.com/CandyTek/ScreenTTS) | Android | 点击控件即可朗读文字，为识字较少的用户提供操作辅助。 |
 | [cs2-moyu · CS2 摸鱼切换器](https://github.com/CandyTek/cs2-moyu) | Windows | 在玩家死亡后自动切换到指定程序或发送快捷键，下一回合开始时自动切回游戏。 |
 | [SettingsShortcut · 设置快捷方式](https://github.com/CandyTek/SettingsShortcut) | Android | 快速打开常用系统设置项，无需申请任何权限。 |
+| [DesktopTodoBoard · 桌面待办](https://github.com/CandyTek/DesktopTodoBoard) | Windows | 在桌面上管理待办事项，支持多个工作区，每个工作区都有独立的清单、进度和回收站。 |
 
 欢迎体验，也欢迎在对应项目的 Issues 中反馈问题或提出建议。
 
